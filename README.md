@@ -15,8 +15,8 @@ Beautiful, minimal marketing website for the EXIF Photo Printer app.
 - `index.html` - Main website page
 - `icon.png` - App icon (vintage printer design)
 - `EXIF Photo Printer-1.0.0.dmg` - Downloadable app (120MB)
-- `img/app-prints.jpg` - App interface screenshot (add this)
-- `img/app-contact-sheet.jpg` - Sample print output (add this)
+- `img/app-prints.jpg`, `img/app-contact-sheet.jpg` - App screenshots (prints grid, letter contact sheet)
+- `img/print-landscape.jpg`, `img/print-portrait.jpg` - Real 4x6 renders
 
 ## To Deploy
 

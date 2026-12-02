@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EXIF Photo Printer - Professional Photo Printing with Camera Data</title>
+    <title>EXIF Photo Printer</title>
     <meta name="description" content="Transform your digital photos into professional prints with embedded EXIF camera data. Perfect for photographers who want technical details on their prints.">
     
     <!-- Open Graph -->
     <meta property="og:title" content="EXIF Photo Printer">
     <meta property="og:description" content="Professional photo printing with embedded camera data">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://exifprinter.ejfox.com/img/print-landscape.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     
     
     <style>
@@ -40,13 +42,56 @@
         
         /* Hero Section */
         .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            padding: 120px 0 100px;
             text-align: left;
             background: #fff;
             position: relative;
+        }
+        
+        .hero-print {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-top: 80px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 12px 40px rgba(0,0,0,0.10);
+        }
+        
+        .hero-caption {
+            margin-top: 14px;
+            color: #888;
+            font-size: 0.8rem;
+        }
+        
+        /* App screenshots */
+        .app {
+            padding: 100px 0;
+            background: #fff;
+            border-top: 1px solid #eee;
+        }
+        
+        .app-shot {
+            margin-top: 60px;
+        }
+        
+        .app-shot img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+        }
+        
+        .app-shot h4 {
+            font-size: 0.8rem;
+            font-weight: 400;
+            margin: 16px 0 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        
+        .app-shot p {
+            color: #666;
+            font-size: 0.85rem;
+            max-width: 560px;
         }
         
         .hero-content {
@@ -214,6 +259,7 @@
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
             margin-top: 40px;
+            align-items: start;
         }
         
         .screenshot-item {
@@ -239,6 +285,7 @@
         
         .screenshot {
             max-width: 100%;
+            max-height: 520px;
             height: auto;
             border: 1px solid #ddd;
             box-shadow: none;
@@ -259,69 +306,44 @@
             font-weight: 300;
         }
         
-        .system-requirements {
-            margin-top: 60px;
-            padding: 40px;
-            background: #f8f9fa;
-            border-radius: 16px;
-            display: inline-block;
+        .system-requirements,
+        .security-notice {
+            margin-top: 50px;
+            padding-top: 24px;
+            border-top: 1px solid #ddd;
+            max-width: 560px;
+            color: #666;
+            font-size: 0.85rem;
         }
         
-        .system-requirements h4 {
-            color: #2c3e50;
-            margin-bottom: 15px;
+        .system-requirements h4,
+        .security-notice h4 {
+            color: #000;
+            font-size: 0.8rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 10px;
         }
         
         .system-requirements ul {
             list-style: none;
-            color: #6c757d;
         }
         
+        .security-notice ol {
+            padding-left: 18px;
+            margin: 10px 0;
+        }
+        
+        .security-notice li,
         .system-requirements li {
-            margin: 8px 0;
+            margin: 4px 0;
         }
         
-        .security-notice {
-            margin-top: 40px;
-            padding: 30px;
-            background: #fff3cd;
-            border: 1px solid #ffeaa7;
-            border-radius: 12px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        
-        .security-notice h4 {
-            color: #856404;
-            margin-bottom: 15px;
-        }
-        
-        .security-notice h5 {
-            color: #856404;
-            margin: 20px 0 10px 0;
-            font-size: 1rem;
-        }
-        
-        .security-notice p {
-            color: #856404;
-            margin-bottom: 15px;
-        }
-        
-        .workaround-steps ol {
-            color: #856404;
-            padding-left: 20px;
-            margin: 15px 0;
-        }
-        
-        .workaround-steps li {
-            margin: 8px 0;
-            line-height: 1.6;
-        }
-        
-        .workaround-steps small {
-            color: #6c5f04;
-            font-style: italic;
+        .download-info a,
+        .security-notice a,
+        .footer a {
+            color: inherit;
         }
         
         /* Footer */
@@ -393,6 +415,8 @@
                     Download
                 </a>
             </div>
+            <img class="hero-print" src="img/print-landscape.jpg" alt="A 4x6 print of a steam train on a mountain railway, with camera, lens, focal length, aperture, shutter speed, ISO and date printed in the white border" width="1800" height="1200">
+            <p class="hero-caption">One of 256 prints from this week's CVS order. Lens, settings and date sit in the border, clear of the lab's trim.</p>
         </div>
     </section>
 
@@ -436,14 +460,41 @@
                 </div>
                 
                 <div class="feature">
-                    <h3>Offline</h3>
-                    <p>No internet required. Your images stay on your machine.</p>
+                    <h3>Rank by Taste</h3>
+                    <p>Scores contrast, symmetry and a single centered subject. Your best frames sort to the front.</p>
                 </div>
                 
                 <div class="feature">
-                    <h3>Free</h3>
-                    <p>Download once. Use forever. No payments, no subscriptions.</p>
+                    <h3>Collapse Bursts</h3>
+                    <p>Ten near-identical frames become one. The best-ranked frame stays.</p>
                 </div>
+                
+                <div class="feature">
+                    <h3>Offline. Free.</h3>
+                    <p>No internet, no account, no payments. Your images stay on your machine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section class="app" id="app">
+        <div class="container">
+            <div class="section-header">
+                <h2>The App</h2>
+                <p>Drop a folder. Rank it. Print it.</p>
+            </div>
+            
+            <div class="app-shot">
+                <img src="img/app-prints.jpg" alt="EXIF Photo Printer window showing a grid of 4x6 prints with EXIF borders and a sidebar of print settings" width="1800" height="1125" loading="lazy">
+                <h4>Individual Prints</h4>
+                <p>Every photo laid out as a 4×6 (or 5×7, 8×10, 11×14), portraits on portrait sheets. The safe margin slider keeps text and image away from the edge a drugstore lab trims.</p>
+            </div>
+            
+            <div class="app-shot">
+                <img src="img/app-contact-sheet.jpg" alt="EXIF Photo Printer window showing a letter-size contact sheet of twenty ranked photos with frame numbers and exposure data" width="1800" height="1125" loading="lazy">
+                <h4>Contact Sheets</h4>
+                <p>Letter or 11×14 pages at 300 DPI, ranked best first. Set a minimum thumbnail size and extra photos go onto more pages instead of shrinking.</p>
             </div>
         </div>
     </section>
@@ -490,13 +541,13 @@
                 <div class="screenshot-grid">
                     <div class="screenshot-item">
                         <h4>Landscape</h4>
-                        <img src="screenshot-1.png" alt="EXIF Print Output - Landscape" class="screenshot">
+                        <img src="img/print-landscape.jpg" alt="Landscape 4x6 print with EXIF border" class="screenshot" loading="lazy">
                         <p>Technical data. Clean layout. Nothing else.</p>
                     </div>
                     <div class="screenshot-item">
                         <h4>Portrait</h4>
-                        <img src="screenshot-2.png" alt="EXIF Print Output - Portrait" class="screenshot">
-                        <p>Camera settings preserved. Image centered. Data visible.</p>
+                        <img src="img/print-portrait.jpg" alt="Portrait 4x6 print on a portrait sheet with EXIF border" class="screenshot" loading="lazy">
+                        <p>Portrait photos get a portrait sheet. Image upright. Data visible.</p>
                     </div>
                 </div>
             </div>
@@ -517,34 +568,26 @@
             
             <div class="download-info">
                 <p>Universal binary. Works offline. Always free.</p>
-                <p>Version 1.3.0 · December 2026 · <a href="https://github.com/ejfox/exif-printer-simple/releases/tag/v1.3.0">What's new</a> · <a href="https://github.com/ejfox/exif-printer-simple/releases">All releases</a></p>
+                <p>Version 1.3.1 · December 2026 · <a href="https://github.com/ejfox/exif-printer-simple/releases/tag/v1.3.0">What's new</a> · <a href="https://github.com/ejfox/exif-printer-simple/releases">All releases</a></p>
             </div>
             
             <div class="system-requirements">
                 <h4>System Requirements</h4>
                 <ul>
                     <li>• macOS 10.15 Catalina or later</li>
-                    <li>• 200 MB free disk space</li>
+                    <li>• 30 MB free disk space</li>
                     <li>• Works on Intel and Apple Silicon Macs</li>
                 </ul>
             </div>
             
             <div class="security-notice">
-                <h4>⚠️ macOS Security Notice</h4>
-                <p>macOS may show a warning that the app "cannot be verified." This is normal for indie apps that aren't notarized through Apple's paid developer program.</p>
-                
-                <div class="workaround-steps">
-                    <h5>To install safely:</h5>
-                    <ol>
-                        <li><strong>Download</strong> the zip, unzip it, and drag the app to Applications</li>
-                        <li><strong>Right-click</strong> on "EXIF Photo Printer.app"</li>
-                        <li><strong>Select "Open"</strong> from the menu</li>
-                        <li><strong>Click "Open"</strong> in the security dialog</li>
-                    </ol>
-                    <p><small>Alternative: Go to System Preferences → Security & Privacy → General, then click "Open Anyway"</small></p>
-                </div>
-                
-                <p><strong>Why this happens:</strong> Apple charges $99/year for code signing certificates. As an indie developer, I've chosen to keep the app free rather than pass that cost to users.</p>
+                <h4>First launch</h4>
+                <p>The app isn't notarized (that costs $99 a year; the app stays free instead), so macOS asks once.</p>
+                <ol>
+                    <li>Download the zip, unzip it, and drag the app to Applications.</li>
+                    <li>Right-click <strong>EXIF Photo Printer.app</strong>, choose <strong>Open</strong>, then <strong>Open</strong> again.</li>
+                </ol>
+                <p>Or: System Settings → Privacy &amp; Security → Open Anyway.</p>
             </div>
         </div>
     </section>
@@ -552,7 +595,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>A tool for photographers.</p>
+            <p>A tool for photographers. · <a href="https://github.com/ejfox/exif-printer-simple">Source</a> · <a href="https://github.com/ejfox/exif-printer-simple/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://ejfox.com">ejfox.com</a></p>
         </div>
     </footer>
 
